@@ -1233,13 +1233,18 @@ main > article.blog-post:first-of-type::before {
                 </aside>
             </div>
             <main>
-                <article class="blog-post" id="post-2026-11-30">
-                    <div class="blog-meta">Novemeber 30, 2026 (11:00 AM)</div>
-                        <p>Guys i took like NO photos this month. wtf kill me</p>
-                        <p>Shame on me fr</p>
+                <article class="blog-post" id="post-2026-12-01">
+                    <div class="blog-meta">December 1, 2026 (11:00 AM)</div>
+                    <h2>December!</h2>
+                    <p>sheesh last nights loss was tough, if i went with will or something i prob wouldve cried.</p>
                 </article>
                 <article class="blog-post" id="post-2026-11-30">
-                    <div class="blog-meta">Novemeber 30, 2026 (3:19 AM)</div>
+                    <div class="blog-meta">November 30, 2026 (11:00 AM)</div>
+                        <p>Guys i took like NO photos this month. wtf kill me</p>
+                        <p>Shame on me</p>
+                </article>
+                <article class="blog-post" id="post-2026-11-30">
+                    <div class="blog-meta">November 30, 2026 (3:19 AM)</div>
                     <h2>That funny feeling</h2>
                     <p>I forget that what im diagnosed with is a lifelong disorder. I have to acknowledge, know, and cope with the fact that sometimes (most nights) Ill feel numb, ineffectual, and/or im faking every laugh and smile. And theyre not much i can do about that, except just fake it till i make it. right?</p>                
                     <p>the worst part is how tiring it is too, not even just for me. its like if you know me theres a weight you take apon yourself to just be around me. I see it in my parents and my brother when i have my bad days, or how sometimes when i talk to my friends and i see that look on there face, a mix of worry and pitty. What do i do?</p>
@@ -1725,14 +1730,6 @@ main > article.blog-post:first-of-type::before {
                     <h5>Graceland Too</h5> 
                     <p>”She said she lived through it to get to this moment” has always hit, especially in a concert setting with the company I am in. Without the breakup, hospitalization, London/Paris, the stupid dating app and the ppl ive met on it (good and bad), <b>I wouldn't be in that seat watching her.</b> So yeah i would say i lived through it to get to that moment. Kinda full circle no? </p>
                 </article>
-                <article class="blog-post" id="post-2026-10-07">
-                    <h1>PINNED!</h1>
-                    <p><li class="new-shiny">New Way To Access The Older Months</li></p>
-                    <p>Now if you guys wanted to look back to the older posts, past the current months, you may use the Calender widget!</p>
-                    <p>Just click on the month and youll be able to swtich months! You will have to look at it on your laptop though.</p>
-                    <p>EDIT: You should see the whole page now on ur phone, just gotta go on landscape mode :)</p>
-                </article>
-                
                 <article class="blog-post" id="post-2026-10-30">
                     <div class='post-meta'>October 30, 2026</div>
                    <p>Im writing this two days into being 21, vodka lemonade in hand (LEGALLY), watching THE best tv show ever in the 17th biggest city in America. Is it weird I feel like a real writer, a bit like Sal no? (For someone who hates On THe Road I do tend to mention and talk about it a lot). It genuinely took me 4 hours to drive from home to here, where it shouldve taken 2 and a half, weird right?</p>
@@ -2403,7 +2400,7 @@ main > article.blog-post:first-of-type::before {
     function getCalendarPosts(root, source = '') {
         return [...root.querySelectorAll('.blog-post')]
         .map((post, index) => {
-            const dateText = post.querySelector('.post-meta, .blog-meta')?.textContent.match(/[A-Z][a-z]+\s+\d{1,2}\s*,\s*\d{4}/)?.[0].replace(/^Augest/i, 'August').replace(/\s*,\s*/, ', ');
+            const dateText = post.querySelector('.post-meta, .blog-meta')?.textContent.match(/[a-z]+\s+\d{1,2}\s*,\s*\d{4}/i)?.[0].replace(/^([a-z]+)/i, (month) => month[0].toUpperCase() + month.slice(1).toLowerCase()).replace(/^Novemeber/i, 'November').replace(/^Augest/i, 'August').replace(/\s*,\s*/, ', ');
             if (!dateText) return null;
             const date = new Date(`${dateText} 12:00:00`);
             if (Number.isNaN(date.getTime())) return null;
