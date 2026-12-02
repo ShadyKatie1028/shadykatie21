@@ -39,7 +39,9 @@
         .hero-background,
         .hero-background2,
         .hero-background3,
-        .hero-background4 {
+        .hero-background4,
+        .hero-background5,
+        .hero-backgroundsf {
             position: relative;
             min-height: 100vh;
             background-size: cover;
@@ -56,12 +58,15 @@
         .hero-background::before,
         .hero-background2::before,
         .hero-background3::before,
-        .hero-background4::before {
+        .hero-background4::before,
+        .hero-background5::before,
+        .hero-backgroundsf::before {
             content: "";
             position: absolute;
             inset: 0;
             background: rgba(12, 15, 18, 0.26);
         }
+
 
         .hero-background {
             background-image: url('Postcard-Background-SD.jpg');
@@ -79,6 +84,9 @@
             background-image: url('Postcard-Background-NY.jpg');
         }
 
+        .hero-background5 {
+            background-image: url('sf postcard 3.pdf');
+        }
         .positioned-text {
             position: relative;
             z-index: 2;
@@ -195,6 +203,21 @@
         </a>
     </div>
 
+     <section class="hero-background5" aria-label="San Francisco postcard section">
+        <div class="positioned-text">
+            <h1>San Francisco</h1>
+            <div class="postcard-layout">
+                <div class="postcard-image front">
+                    <img src="Sf postcard 2.png" alt="San Francisco postcard front image">
+                </div>
+                <div class="postcard-image back">
+                    <img src="Sf postcardback.png" alt="San Francisco postcard back image">
+                </div>
+            </div>
+            <div class="postcard-location-date">📍San Francisco • October 2026</div>
+        </div>
+    </section>
+
     <section class="hero-background" aria-label="San Diego postcard section">
         <div class="positioned-text">
             <h1>San Diego</h1>
@@ -244,8 +267,15 @@
     <section class="hero-background4" aria-label="New York postcard section" loading="lazy">
         <div class="positioned-text">
             <h2>New York</h2>
-            <div class="postcard-location-date">📍New York • August 2026 </div>
+            <div class="postcard-layout">
+                <div class="postcard-image front">
+                    <img src="NYCpostcard6.png" alt="New York postcard front image">
+                </div>
+                <div class="postcard-image back">
+                    <img src="NYCpost.png" alt="New York postcard back image">
+                </div>
         </div>
+            <div class="postcard-location-date">📍New York • August 2026 </div>
     </section>
 </body>
 
