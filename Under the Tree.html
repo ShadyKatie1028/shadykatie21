@@ -1054,7 +1054,7 @@ main > article.blog-post:first-of-type::before {
     line-height: 1.35;
 }
 
-.entries-calendar-list li span.heart {
+.entries-calendar-list li span.snowflake {
     color: #a0522d;
     flex-shrink: 0;
 }
@@ -2504,13 +2504,13 @@ main > article.blog-post:first-of-type::before {
         calendarList.replaceChildren();
         monthPosts.slice(0, 4).forEach(({ post, href }) => {
             const item = document.createElement('li');
-            const heart = document.createElement('span');
-            heart.className = 'heart';
-            heart.textContent = '♡';
+            const snowflake = document.createElement('span');
+            snowflake.className = 'snowflake';
+            snowflake.textContent = '❄';
             const link = document.createElement('a');
             link.href = href;
             link.textContent = post.querySelector('h2, h4, p:not(.post-meta):not(.blog-meta)')?.textContent.trim().slice(0, 60) || 'Blog entry';
-            item.append(heart, link);
+            item.append(snowflake, link);
             calendarList.append(item);
         });
         renderBlogFeed();
