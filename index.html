@@ -182,6 +182,16 @@
 .currently-list li.currently-subitem {
     padding-left: 0;
 }
+        @media (max-width: 700px) {
+            .feature-grid { flex-wrap: wrap; }
+            .feature-card { flex: 1 1 120px !important; }
+            .card-image { width: min(100%, 400px) !important; height: auto !important; }
+        }
+
+        @media (max-width: 480px) and (orientation: portrait) {
+            .feature-grid { gap: 16px 8px; }
+            .feature-card-image { max-width: 82px; max-height: 82px; }
+        }
     </style>
 </head>
 <body>
