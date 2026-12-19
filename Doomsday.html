@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>the nerdy stuff</title>
+    <style>
+        body {
+            margin: 0;
+            background:
+                linear-gradient(rgba(238, 231, 216, 0.82), rgba(238, 231, 216, 0.82)),
+                url("doomsday.jpeg") center top / cover fixed;
+            color: #25211d;
+            font-family: "Trebuchet MS", Arial, sans-serif;
+        }
+
+        .page {
+            width: min(1100px, calc(100% - 24px));
+            margin: 30px auto;
+        }
+
+        .back {
+            display: inline-block;
+            margin-bottom: 14px;
+            color: #675d50;
+            text-decoration: none;
+        }
+
+        header {
+            transform: rotate(-1deg);
+            padding: 28px;
+            background: #fffdf7;
+            border: 2px solid #25211d;
+            box-shadow: 8px 8px 0 #25211d;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: clamp(48px, 12vw, 90px);
+            line-height: 0.9;
+            text-transform: lowercase;
+        }
+
+        .subtitle {
+            margin: 16px 0 0;
+            font-size: 18px;
+        }
+
+        .warning {
+            margin: 28px 0;
+            padding: 12px 16px;
+            background: #f1c4c4;
+            border: 2px dashed #25211d;
+            transform: rotate(1deg);
+        }
+
+        .main-layout {
+            display: grid;
+            grid-template-columns: 245px minmax(0, 1fr) 245px;
+            gap: 18px;
+            align-items: start;
+        }
+
+        .side {
+            display: grid;
+            gap: 18px;
+        }
+
+        .note {
+            padding: 20px;
+            background: #fffdf7;
+            border: 2px solid #25211d;
+            box-shadow: 5px 5px 0 #25211d;
+        }
+
+        .side:first-child .note {
+            background: #d4e2ca;
+            transform: rotate(-1deg);
+        }
+
+        .side:last-child .note {
+            background: #d4e1ed;
+            transform: rotate(1deg);
+            text-align: center;
+        }
+
+        .favorite-quote {
+            margin: 0;
+            font-size: 20px;
+            line-height: 1.5;
+        }
+
+        h2 {
+            margin: 0 0 12px;
+            text-transform: lowercase;
+        }
+
+        ul {
+            margin: 0;
+            padding-left: 22px;
+            line-height: 1.7;
+        }
+
+        .rant {
+            margin: 24px 0;
+            padding: 24px;
+            background: #25211d;
+            color: #fffdf7;
+            border-radius: 40px;
+            font-size: 20px;
+            text-align: center;
+        }
+
+        .posts {
+            display: grid;
+            gap: 18px;
+        }
+
+        .post {
+            padding: 22px;
+            background: #fffdf7;
+            border: 2px solid #25211d;
+            box-shadow: 5px 5px 0 #25211d;
+        }
+
+        .post time {
+            color: #7a6f60;
+            font-size: 14px;
+        }
+
+        .post h2 {
+            margin-top: 6px;
+            text-transform: none;
+        }
+
+        .post p {
+            line-height: 1.7;
+        }
+
+        footer {
+            margin-top: 24px;
+            text-align: center;
+            color: #675d50;
+        }
+
+        @media (max-width: 850px) {
+            .main-layout {
+                grid-template-columns: 1fr;
+            }
+
+            .side {
+                grid-template-columns: 1fr;
+            }
+
+            .center {
+                order: -1;
+            }
+
+            header { box-shadow: 5px 5px 0 #25211d; }
+        }
+
+        @media (max-width: 600px) {
+            .side { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <div class="page">
+        <a class="back" href="Under the Tree.html">← back to under the tree</a>
+
+        <header>
+            <h1>the nerdy stuff</h1>
+            <p class="subtitle">movies, tv, comics, theories, and things i cannot stop thinking about</p>
+        </header>
+
+        <p class="warning"><b>spoiler-ish!</b> stuff here might reveal plot details</p>
+
+        <div class="main-layout">
+            <div class="side">
+                <section class="note">
+                    <h2>currently watching</h2>
+                    <p><strong>movie / show:</strong></p>
+                    <p>add what you’re watching here</p>
+                </section>
+            </div>
+
+            <div class="center">
+                <p class="rant">okay hear me out…</p>
+
+                <div class="posts">
+            <article class="post">
+                <time>December 19, 2026</time>
+                <h2>What Makes a Story Stick?</h2>
+                <p>The stories I keep thinking about are not always the biggest or the loudest. Sometimes it is one character, one shot, or one tiny moment that makes the whole thing stay with you.</p>
+            </article>
+
+            <article class="post">
+                <h2>Movie Night Notes</h2>
+                <p>A good movie night means making a snack, ignoring my phone, and immediately forming an overconfident theory by the second act.</p>
+            </article>
+
+            <article class="post">
+                <h2>Comic Book Appreciation Post</h2>
+                <p>Comic panels do so much with such a small amount of space. The pacing, the colors, the expressions, and the impossible poses make them feel like their own little world.</p>
+            </article>
+
+                    <article class="post">
+                        <h2>Theories That Probably Make No Sense</h2>
+                        <p>This is where I will put ideas that seem brilliant at midnight and slightly embarrassing in the morning. No evidence required. Probably.</p>
+                    </article>
+                </div>
+            </div>
+
+            <div class="side">
+                <section class="note">
+                    <h2>favorite quote</h2>
+                    <p class="favorite-quote">“The smallest detail can be the biggest clue.”</p>
+                </section>
+            </div>
+        </div>
+
+        <footer>constantly being edited in my head</footer>
+    </div>
+</body>
+</html>

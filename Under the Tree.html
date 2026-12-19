@@ -368,6 +368,10 @@
          transform: rotate(-1.5deg);
     }
 
+    .nerd-sticky-note {
+       margin-top: -12px;
+    }
+
          .todo-widget {
     position: relative;
     width: 100%;
@@ -1209,13 +1213,13 @@ main > article.blog-post:first-of-type::before {
                     </ul>
                 </div>
 
-                <aside class="sticky-sidebar left-sticky-note" aria-label="Note to self">
-                    <img src="washi tape.png" alt="" class="washi-tape">
+                <div class="sticky-sidebar left-sticky-note">
+                    <img src="tape3.png" alt="Washi Tape" class="washi-tape">
                     <p class="note-heading">Note to Self:</p>
                     <p class="note-text note-text--handwritten">
-                        <span>Go Check Out <a href="https://kittenluv1.com/blog/2026/">Erica's Blog!</a></span>
+                        <span>Click on the calendar to view older blog posts!</span>
                     </p>
-                </aside>
+                </div>
 
                 <aside class="guestbook-widget" aria-label="Guestbook">
                     <h2 class="guestbook-heading">Guestbook</h2>
@@ -2480,15 +2484,15 @@ main > article.blog-post:first-of-type::before {
             </main>
 
             <div class="right-rail">
-        
-                <div class="sticky-sidebar">
-                    <img src="tape3.png" alt="Washi Tape" class="washi-tape">
-                    <p class="note-heading">Note to Self:</p>
+
+                <aside class="sticky-sidebar nerd-sticky-note" aria-label="Nerd page link">
+                    <img src="meanwhile.png" alt="" class="washi-tape">
+                    <p class="note-heading">Nerd Stuff:</p>
                     <p class="note-text note-text--handwritten">
-                        <span>Click on the calendar to view older blog post!
-                        </span>
+                        <a href="Doomsday.html">Check out the nerd page →</a>
                     </p>
-                </div>
+                </aside>
+        
                           <div class="entries-calendar">
                     <p class="entries-calendar-heading">my blog entries</p>
                     <button class="entries-calendar-close" id="entries-calendar-close" type="button" aria-label="Close enlarged calendar">&times;</button>
@@ -2512,7 +2516,16 @@ main > article.blog-post:first-of-type::before {
     href="https://moonphase.guide/">
         <img src="https://moonphase.guide/module/MbjE4U1ZvVnN1U1pKWTZLcUZFSFpkcHpLMnJ0VVV4Wmd5c2lOTjZYZEhKQnZsbXRURG5YaWxNNmxDZzFpdFlCRkhKVmROVkVBc0tpWWpIeEhNRE1BWUE9PQ.png" />
  </a>
-                <div class="todo-widget">
+
+               <aside class="sticky-sidebar left-sticky-note" aria-label="Note to self">
+                   <img src="washi tape.png" alt="" class="washi-tape">
+                   <p class="note-heading">Note to Self:</p>
+                   <p class="note-text note-text--handwritten">
+                       <span>Go Check Out <a href="https://kittenluv1.com/blog/2026/">Erica's Blog!</a></span>
+                   </p>
+               </aside>
+
+               <div class="todo-widget">
                     <p class="todo-heading">To Do List:</p>
                     <div class="todo-box">
                         <ul class="todo-list" id="todoList">
