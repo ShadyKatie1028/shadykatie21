@@ -1114,35 +1114,42 @@ main > article.blog-post:first-of-type::before {
 
 @media (max-width: 1170px) and (orientation: landscape) {
     .content-shell {
-        grid-template-columns: 180px minmax(0, 1fr) 180px;
-        gap: 16px;
+        grid-template-columns: minmax(0, 1fr) minmax(180px, 230px);
+        gap: 14px;
     }
 
-    .left-rail,
+    .left-rail {
+        display: none;
+    }
+
+    .content-shell > main {
+        grid-column: 1;
+        grid-row: 1;
+    }
+
     .right-rail {
         display: flex;
-        gap: 16px;
+        grid-column: 2;
+        grid-row: 1;
+        gap: 0;
     }
 
-    .currently-widget,
-    .sticky-sidebar,
-    .guestbook-widget,
-    .guestbook-recent-widget,
-    .todo-widget,
-    .right-rail > a,
-    .right-rail > div:not(.entries-calendar),
-    .right-rail > a,
-    .right-rail img {
-        max-width: 100%;
-        height: auto;
+    .right-rail > :not(.entries-calendar) {
+        display: none;
     }
 
-    .currently-widget,
-    .sticky-sidebar,
-    .guestbook-widget,
-    .guestbook-recent-widget,
-    .todo-widget {
-        display: block;
+    .entries-calendar {
+        padding: 14px 10px;
+    }
+
+    .entries-calendar-grid .day-cell {
+        height: 28px;
+    }
+
+    .entries-calendar-grid .day-num {
+        width: 22px;
+        height: 22px;
+        font-size: 0.82rem;
     }
 }
 
